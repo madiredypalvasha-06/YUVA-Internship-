@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract portrait illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8dfd2"/>
+      <stop offset="100%" stop-color="#d6cabb"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97a5f"/>
+      <stop offset="100%" stop-color="#c45d3c"/>
+    </linearGradient>
+    <pattern id="grain" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.5" fill="#1a1c18" opacity="0.06"/>
+      <circle cx="3" cy="3" r="0.4" fill="#1a1c18" opacity="0.04"/>
+    </pattern>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <!-- decorative arch -->
+  <path d="M150 820 L150 380 Q150 150 400 150 Q650 150 650 380 L650 820 Z" fill="#f3eee7" opacity="0.7"/>
+  <path d="M150 820 L150 380 Q150 150 400 150 Q650 150 650 380 L650 820" fill="none" stroke="#1a1c18" stroke-width="1" opacity="0.2"/>
+  <!-- sun -->
+  <circle cx="520" cy="300" r="120" fill="url(#sun)" opacity="0.85"/>
+  <!-- horizon lines -->
+  <g stroke="#1a1c18" stroke-width="0.8" opacity="0.18" fill="none">
+    <line x1="80" y1="720" x2="720" y2="720"/>
+    <line x1="80" y1="750" x2="720" y2="750"/>
+    <line x1="80" y1="780" x2="720" y2="780"/>
+  </g>
+  <!-- abstract landscape -->
+  <path d="M0 680 C120 640 200 700 320 650 C440 600 500 660 620 620 C700 595 750 620 800 600 L800 1000 L0 1000 Z" fill="#5f6a52" opacity="0.25"/>
+  <path d="M0 760 C100 730 220 780 340 740 C460 700 560 750 660 720 C720 705 760 720 800 710 L800 1000 L0 1000 Z" fill="#5f6a52" opacity="0.35"/>
+  <!-- figure silhouette (abstract) -->
+  <g fill="#1a1c18">
+    <!-- head -->
+    <ellipse cx="395" cy="390" rx="72" ry="82" />
+    <!-- neck -->
+    <path d="M365 455 L365 500 L425 500 L425 455 Q395 475 365 455 Z"/>
+    <!-- shoulders/body -->
+    <path d="M250 820 C250 700 290 560 365 510 L425 510 C500 560 540 700 540 820 Z"/>
+    <!-- hair detail -->
+    <path d="M330 370 C325 310 350 270 400 265 C455 260 480 310 470 375 C465 340 445 310 400 305 C355 310 335 340 330 370 Z" fill="#1a1c18"/>
+  </g>
+  <!-- face highlight -->
+  <ellipse cx="375" cy="385" rx="28" ry="35" fill="#f3eee7" opacity="0.08"/>
+  <!-- accent circle ring -->
+  <circle cx="520" cy="300" r="145" fill="none" stroke="#c45d3c" stroke-width="1" opacity="0.5"/>
+  <!-- botanical accent -->
+  <g stroke="#5f6a52" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M620 820 C620 740 590 700 560 660"/>
+    <path d="M560 660 C540 640 520 645 510 630 C530 625 550 630 565 650"/>
+    <path d="M580 700 C560 690 545 695 535 680 C555 675 575 685 585 700"/>
+    <path d="M600 750 C620 735 640 735 655 725 C645 750 625 760 605 760"/>
+    <path d="M610 780 C590 770 575 775 565 765 C585 758 605 768 612 785"/>
+  </g>
+  <!-- small star/sparkle -->
+  <g fill="#c45d3c" opacity="0.8">
+    <path d="M200 260 L206 276 L222 276 L209 286 L214 302 L200 292 L186 302 L191 286 L178 276 L194 276 Z" transform="scale(0.6) translate(120 140)"/>
+  </g>
+  <!-- name monogram -->
+  <text x="400" y="920" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#1a1c18" text-anchor="middle" letter-spacing="18" opacity="0.55">PM</text>
+  <line x1="300" y1="945" x2="500" y2="945" stroke="#c45d3c" stroke-width="1" opacity="0.6"/>
+  <!-- grain overlay -->
+  <rect width="800" height="1000" fill="url(#grain)"/>
+</svg>
