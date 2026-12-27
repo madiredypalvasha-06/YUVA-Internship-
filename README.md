@@ -3,10 +3,10 @@
 A responsive personal portfolio website built with HTML, CSS, and JavaScript.
 
 ## Live Demo
-**https://madiredypalvasha-06.github.io/week1-html-portfolio/**
+**https://madiredypalvasha-06.github.io/YUVA-Internship-/**
 
 ## How to Open (from GitHub)
-1. Open the repository: https://github.com/madiredypalvasha-06/week1-html-portfolio
+1. Open the repository: https://github.com/madiredypalvasha-06/YUVA-Internship-
 2. Click the live demo link above, **or** in the repo open **Deployments** → **github-pages** → click the site URL.
 3. The portfolio opens in your browser (no setup required).
 
@@ -18,8 +18,8 @@ A responsive personal portfolio website built with HTML, CSS, and JavaScript.
 
 ### Option B — Clone
 ```bash
-git clone https://github.com/madiredypalvasha-06/week1-html-portfolio.git
-cd week1-html-portfolio
+git clone https://github.com/madiredypalvasha-06/YUVA-Internship-.git
+cd YUVA-Internship-
 ```
 Then open `index.html` in your browser.
 
